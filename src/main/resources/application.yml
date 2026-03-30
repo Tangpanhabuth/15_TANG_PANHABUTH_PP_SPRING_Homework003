@@ -1,0 +1,13 @@
+spring:
+  application:
+    name : API_Exception
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pp_api_validate
+    username: postgres
+    password: Buth1234
+
+server:
+  port: 8081
+
+
